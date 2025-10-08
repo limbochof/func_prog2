@@ -1,0 +1,20 @@
+{
+  "accounts": [
+    {"id": "a1", "name": "Kaspi", "balance": 100000, "currency": "KZT"},
+    {"id": "a2", "name": "Halyk", "balance": 50000, "currency": "KZT"},
+    {"id": "a3", "name": "Cash", "balance": 20000, "currency": "KZT"}
+  ],
+  "categories": [
+    {"id": "c1", "name": "Еда", "parent_id": null, "type": "expense"},
+    {"id": "c2", "name": "Транспорт", "parent_id": null, "type": "expense"},
+    {"id": "c3", "name": "Доход", "parent_id": null, "type": "income"}
+  ],
+  "transactions": [
+    {"id": "t1", "account_id": "a1", "cat_id": "c1", "amount": -5000, "ts": "2025-10-01", "note": "Обед"},
+    {"id": "t2", "account_id": "a1", "cat_id": "c3", "amount": 30000, "ts": "2025-10-02", "note": "Зарплата"}
+  ],
+  "budgets": [
+    {"id": "b1", "cat_id": "c1", "limit": 20000, "period": "month"},
+    {"id": "b2", "cat_id": "c2", "limit": 10000, "period": "month"}
+  ]
+}
